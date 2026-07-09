@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <title>Dashboard</title>
+        <link rel="stylesheet"href="style.css">
+    </head>
+    <body>
+        <h1>Project Dashboard</h1>
+        <input type="text"id="projectName"placeholder="projectName">
+        <button onclick="createProject()">Create Project</button>
+        <h2>Projects</h2>
+        <ul id="projectList"></ul>
+        <h2>Tasks</h2>
+        <input type="text"id="taskName"placeholder="Task Name">
+        <input type="text"id="assignedTo"placeholder="Assigned To">
+        <button onclick="createTask()">Create Task</button>
+        <ul id="taskList"></ul>
+        <script src="/socket.io/socket.io.js"></script>
+        <script src="script.js"></script>
+        <h2>Add comment</h2>
+        <input type="text"id="comment"placeholder="Enter Comment">
+        <button onclick="addComment()">Add Comment</button>
+        <ul id="commentList"></ul>
+        <h2>"Notifications"</h2>
+        <ul id="notification"></ul>        
+        </body>
+        </html>

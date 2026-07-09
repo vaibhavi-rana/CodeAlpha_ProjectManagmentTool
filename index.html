@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Management Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Project Management Tool</h1>
+
+<h2>Register</h2>
+<input type="text" id="username" placeholder="Username">
+<button onclick="register()">Register</button>
+
+<hr>
+
+<h2>Create Project</h2>
+<input type="text" id="projectName" placeholder="Project Name">
+<button onclick="createProject()">Create Project</button>
+
+<hr>
+
+<h2>Create Task</h2>
+<input type="text" id="taskName" placeholder="Task Name">
+<input type="text" id="assignedTo" placeholder="Assign To">
+<button onclick="createTask()">Create Task</button>
+
+<hr>
+
+<h2>Add Comment</h2>
+<input type="text" id="comment" placeholder="Comment">
+<button onclick="addComment()">Add Comment</button>
+
+<hr>
+
+<h2>Notifications</h2>
+<ul id="notifications"></ul>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
